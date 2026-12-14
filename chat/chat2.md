@@ -1,3 +1,5 @@
+## Chat by Claude AI
+
 ## Question
 
 Can I split the same AI answer processing through several computers? I am thinking to create an Ollama like api, but that can use several computers at once to answer the same question, in case of needing to have more ram available in a single computer. My idea is, for questions that need larger models or long context, I can spread the ram usage through several computers to the same question.
